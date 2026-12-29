@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تكنو بازار ليبيا - المتجر الإلكتروني</title>
+    <style>
+        :root {
+            --primary: #0f172a;
+            --secondary: #059669;
+            --accent: #f59e0b;
+            --bg: #f8fafc;
+            --text: #334155;
+            --white: #ffffff;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+        header {
+            background-color: var(--white);
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary);
+        }
+        .cod-badge {
+            background-color: #ecfdf5;
+            color: var(--secondary);
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 0.9rem;
+            border: 1px solid #a7f3d0;
+        }
+        .hero {
+            background: linear-gradient(135deg, var(--primary), #1e293b);
+            color: var(--white);
+            text-align: center;
+            padding: 4rem 1rem;
+        }
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            color: #94a3b8;
+            margin-bottom: 2rem;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 3rem 1rem;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 2.5rem;
+            color: var(--primary);
+        }
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        .card {
+            background: var(--white);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            background-color: #e2e8f0;
+        }
+        .card-content {
+            padding: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+        .card-title {
+            font-size: 1.25rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+            color: var(--primary);
+        }
+        .card-price {
+            font-size: 1.5rem;
+            color: var(--secondary);
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+        .card-desc {
+            font-size: 0.95rem;
+            color: #64748b;
+            margin-bottom: 1.5rem;
+            flex-grow: 1;
+        }
+        .whatsapp-btn {
+            background-color: #25d366;
+            color: var(--white);
+            border: none;
+            padding: 0.75rem 1rem;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            text-decoration: none;
+            transition: background-color 0.2s;
+        }
+        .whatsapp-btn:hover {
+            background-color: #20ba5a;
+        }
+        .faq-section {
+            background-color: var(--white);
+            padding: 4rem 1rem;
+            margin-top: 4rem;
+        }
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .faq-item {
+            margin-bottom: 1.5rem;
+            border-bottom: 1px solid #e2e8f0;
+            padding-bottom: 1.5rem;
+        }
+        .faq-question {
+            font-weight: bold;
+            font-size: 1.1rem;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+        .faq-answer {
+            color: #64748b;
+        }
+        footer {
+            background-color: var(--primary);
+            color: var(--white);
+            text-align: center;
+            padding: 2rem;
+            margin-top: auto;
+        }
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            header { padding: 1rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">تكنو بازار ليبيا</div>
+        <div class="cod-badge">الدفع عند الاستلام في ليبيا (COD)</div>
+    </header>
+
+    <section class="hero">
+        <h1>تسوق بذكاء.. اطلب اليوم وادفع عند باب بيتك</h1>
+        <p>مقرنا مصراتة — نوصل لجميع المدن الليبية (طرابلس، بنغازي، والمزيد)</p>
+    </section>
+
+    <main class="container">
+        <h2 class="section-title">منتجات مميزة</h2>
+        <div class="products-grid">
+            
+            <!-- المنتج الأول -->
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=600&q=80" alt="مكانسة سيارة لاسلكية محمولة 120 واط">
+                <div class="card-content">
+                    <h3 class="card-title">مكانسة سيارة لاسلكية محمولة 120 واط</h3>
+                    <div class="card-price">189 د.ل</div>
+                    <p class="card-desc">وداعاً للغبار والأوساخ في سيارتك! قوة شفط جبارة 120 واط، بطارية قوية تعمل حتى 30 دقيقة ورؤوس متعددة لتنصل إلى أضيق الزوايا.</p>
+                    <a href="#" class="whatsapp-btn" onclick="orderWhatsApp('مكانسة سيارة لاسلكية محمولة 120 واط', '189 د.ل')">
+                        طلب عبر واتساب
+                    </a>
+                </div>
+            </div>
+
+            <!-- المنتج الثاني -->
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=80" alt="جهاز عرض محمول Mini Projector">
+                <div class="card-content">
+                    <h3 class="card-title">جهاز عرض محمول Mini Projector</h3>
+                    <div class="card-price">549 د.ل</div>
+                    <p class="card-desc">حول غرفتك أو استراحتك إلى سينما منزلية متكاملة! شاشة واضحة تصل إلى 100 بوصة لمشاهدة المباريات والأفلام بأجمل دقة وبحجم بحجم الكف.</p>
+                    <a href="#" class="whatsapp-btn" onclick="orderWhatsApp('جهاز عرض محمول Mini Projector', '549 د.ل')">
+                        طلب عبر واتساب
+                    </a>
+                </div>
+            </div>
+
+            <!-- المنتج الثالث -->
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=600&q=80" alt="جهاز إزالة الشعر بالضوء النبضي IPL المنزلي">
+                <div class="card-content">
+                    <h3 class="card-title">جهاز إزالة الشعر بالضوء النبضي IPL المنزلي</h3>
+                    <div class="card-price">379 د.ل</div>
+                    <p class="card-desc">بـ 999 ألف ومضة و5 مستويات طاقة يمنحك نعومة تدوم طويلاً وأنت في راحة بيتك. بديل اقتصادي وآمن عن صالونات التجميل.</p>
+                    <a href="#" class="whatsapp-btn" onclick="orderWhatsApp('جهاز إزالة الشعر بالضوء النبضي IPL المنزلي', '379 د.ل')">
+                        طلب عبر واتساب
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <section class="faq-section">
+        <div class="faq-container">
+            <h2 class="section-title">الأسئلة الشائعة للتوصيل في ليبيا</h2>
+            
+            <div class="faq-item">
+                <div class="faq-question">ما هي المدة المستغرقة لتوصيل الطلب إلى مدينتي؟</div>
+                <div class="faq-answer">التسليم داخل المدن الرئيسية (مصراتة، طرابلس، بنغازي) يستغرق عادةً من 24 إلى 48 ساعة، بينما يستغرق الشحن بين المدن الأخرى من 2 إلى 4 أيام عمل.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">هل يدعم المتجر الدفع عند الاستلام (COD) في جميع المدن؟</div>
+                <div class="faq-answer">نعم، نوفر خدمة الدفع عند الاستلام كطريقة أساسية، مع إمكانية الفحص السريع للمنتج أمام المندوب قبل إتمام الدفع.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">هل توجد رسوم إضافية على التوصيل؟</div>
+                <div class="faq-answer">تختلف رسوم التوصيل حسب المدينة وموقع التسليم، ويتم إعلامك بالثبت النهائي وتكلفة الشحن بالتفصيل عند تأكيد طلبك عبر الهاتف أو الواتساب.</div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 تكنو بازار ليبيا. جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <script>
+        function orderWhatsApp(productName, productPrice) {
+            const phone = "218910000000";
+            const message = `مرحباً، أود طلب المنتج التالي:\n\n*المنتج:* ${productName}\n*السعر:* ${productPrice}\n\nيرجى تأكيد الطلب.`;
+            const encodedMessage = encodeURIComponent(message);
+            const url = `https://wa.me/${phone}?text=${encodedMessage}`;
+            window.open(url, '_blank');
+        }
+    </script>
+</body>
+</html>
